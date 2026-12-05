@@ -46,6 +46,9 @@ ball pit, and a background soundtrack.
   every click on the page beneath it.
 - `lib/models.ts` also preloads the GLBs during the splash; the splash % is
   real download/decode progress (min 1.2 s, 10 s escape hatch).
+- Résumé: `public/resume.pdf`, linked via `site.resume` in content.ts from the
+  desktop navbar, the mobile menu and the Contact buttons. Update it by
+  replacing that file under the same name.
 - `components/TechBalls.tsx` — matter.js ball pit; labels come from
   `techBalls` in content.ts.
 - Section components: `Hero`, `About`, `WhatIDo`, `Timeline` (career),

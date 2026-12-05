@@ -157,6 +157,16 @@ export default function Menu() {
               >
                 GitHub ↗
               </a>
+              {site.resume && (
+                <a
+                  href={site.resume}
+                  target="_blank"
+                  rel="noopener"
+                  className="hover:text-accent"
+                >
+                  Résumé ↓
+                </a>
+              )}
               <span>
                 ♪ {site.music.title} — {site.music.artist}
               </span>

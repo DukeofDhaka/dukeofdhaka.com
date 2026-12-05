@@ -41,6 +41,16 @@ export default function Navbar() {
             {l.label}
           </button>
         ))}
+        {site.resume && (
+          <a
+            href={site.resume}
+            target="_blank"
+            rel="noopener"
+            className="font-display text-sm font-bold uppercase tracking-[0.2em] text-paper transition-opacity hover:opacity-60"
+          >
+            Résumé
+          </a>
+        )}
       </nav>
     </div>
   );

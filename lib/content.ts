@@ -18,6 +18,9 @@ export const site = {
   emailSubject: "Hello from dukeofdhaka.com",
   github: "https://github.com/DukeofDhaka",
   linkedin: "https://www.linkedin.com/in/tahsinfatin/",
+  // Résumé PDF served from public/resume.pdf. To update it, replace that file
+  // (keep the name) and push — every résumé button points here.
+  resume: "/resume.pdf",
   music: {
     title: "23 Theme (From “AA23”)",
     artist: "Anirudh Ravichander",
