@@ -61,6 +61,16 @@ export default function Footer() {
           >
             GitHub ↗
           </a>
+          {site.resume && (
+            <a
+              href={site.resume}
+              target="_blank"
+              rel="noopener"
+              className="font-display rounded-full border border-paper/25 px-8 py-4 text-sm font-bold uppercase tracking-wide text-paper transition-colors hover:border-accent hover:text-accent"
+            >
+              Résumé ↓
+            </a>
+          )}
           {site.linkedin && (
             <a
               href={site.linkedin}
